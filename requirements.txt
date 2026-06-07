@@ -1,0 +1,12 @@
+flask
+flask-cors
+psutil
+scikit-learn
+xgboost
+numpy
+pandas
+reportlab
+watchdog
+python-nmap
+joblib
+Werkzeug

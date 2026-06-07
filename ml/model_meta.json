@@ -1,0 +1,40 @@
+{
+  "trained_at": "2026-06-06T23:36:14.289955",
+  "n_samples": 5000,
+  "clf_accuracy": 89.2,
+  "reg_mae": 2.55,
+  "feature_names": [
+    "firewall_active",
+    "antivirus_active",
+    "total_processes",
+    "suspicious_processes",
+    "open_ports",
+    "suspicious_ports",
+    "network_connections",
+    "external_connections",
+    "suspicious_connections",
+    "usb_devices",
+    "updates_available",
+    "pending_updates"
+  ],
+  "labels": [
+    "Low",
+    "Medium",
+    "High",
+    "Critical"
+  ],
+  "feature_importances": {
+    "firewall_active": 0.2339,
+    "antivirus_active": 0.246,
+    "total_processes": 0.0391,
+    "suspicious_processes": 0.1083,
+    "open_ports": 0.0756,
+    "suspicious_ports": 0.0962,
+    "network_connections": 0.0383,
+    "external_connections": 0.0327,
+    "suspicious_connections": 0.04,
+    "usb_devices": 0.0128,
+    "updates_available": 0.021,
+    "pending_updates": 0.056
+  }
+}
